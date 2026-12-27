@@ -369,15 +369,15 @@ header h2 { text-shadow: 0 2px 8px #160605aa; letter-spacing: .02em; }
   bottom: 10px;
   z-index: 20;
   min-width: 0;
-  padding: 8px 14px;
+  padding: 12px 18px;
   color: #fff0c6;
   background: linear-gradient(#a72219, #76130f);
   border: 2px solid #e1bd73;
   border-radius: 24px;
-  font: 600 14px 'Noto Serif Bengali', serif;
+  font: 600 18px 'Noto Serif Bengali', serif;
   box-shadow: 0 3px 8px #18070688;
 }
 @media (max-width: 559px) {
-  .music-toggle { left: 8px; bottom: 8px; font-size: 12px; }
+  .music-toggle { left: 8px; bottom: 8px; font-size: 16px; }
   .site-credit { right: 6px; bottom: 6px; }
 }
